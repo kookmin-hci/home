@@ -61,7 +61,7 @@
 
 - citation: '**Minwoo Kim**, **Sang Min Yoon** "ContrastCoop: Cross-Agent Contrastive Alignment for Sparse Query Cooperative Perception", *The Association for the Advancement of Artificial Intelligence 2027*, February 2027'
   date: 2026
-  image: '\static\assets\img\landing\AAAΙ_ContrastCoop.png'
+  image: '/static/assets/img/pub/blank.jpg'
   pdf: 
 
 - citation: '**Heetae Han**, **Sang Min Yoon** "Monocular 3D Detection via Depth and Occupancy-Aware Representation Learning", *IEEE Transactions on Intelligent Vehicles*, October 2026'
