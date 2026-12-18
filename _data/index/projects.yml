@@ -2,6 +2,13 @@
 # If you don't have language feature(language.yml is empty), ignore "i18n" items
 # Suggest projects' img be located at '/static/assets/img/landing', and edit following img items.
 
+- name: "Label-Free Quantum Anomaly Detection for 5G Security: A Comparative Study"
+  i18n:
+  gh_user: 
+  repo: 
+  img: /static/assets/img/landing/mobisec_2026.jpg
+  desc: "SeonMin Kim, Hoseok Kwon, Ilsun You, Sang Min Yoon, Label-Free Quantum Anomaly Detection for 5G Security: A Comparative Study, Mobisec 2026, December 2026"
+
 
 - name: "ContrastCoop: Cross-Agent Contrastive Alignment for Sparse Query Cooperative Perception"
   i18n:

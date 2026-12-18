@@ -63,6 +63,11 @@
   date: 2026
   image: '/static/assets/img/pub/blank.jpg'
   pdf:
+  
+- citation: '**SeonMin Kim**, **Hoseok Kwon**, **Ilsun You**, **Sang Min Yoon** "Label-Free Quantum Anomaly Detection for 5G Security: A Comparative Study", *Mobisec 2026*, December 2026'
+  date: 2026
+  image: '/static/assets/img/pub/blank.jpg'
+  pdf: 
 
 - citation: '**Minwoo Kim**, **Sang Min Yoon** "ContrastCoop: Cross-Agent Contrastive Alignment for Sparse Query Cooperative Perception", *The Association for the Advancement of Artificial Intelligence 2027*, February 2027'
   date: 2026
