@@ -17,7 +17,7 @@
   img: /static/assets/img/landing/2026_ai_reward.jpg
   desc: SeonMin Kim, 서울미래인재재단, June 2026 
   #img_size: 10
-  
+
 - name: "ContrastCoop: Cross-Agent Contrastive Alignment for Sparse Query Cooperative Perception"
   i18n:
   gh_user: 
@@ -62,14 +62,6 @@
   img: /static/assets/img/landing/cvpr2026_hyewon.png
   desc: HyeWon Hwang and Sang Min Yoon, "SSM-Aware Token-Efficient VMamba via Adaptive Patch Pruning and Merging for Person Re-Identification", IEEE/CVF Conference on Computer Vision and Pattern Recognition(CVPR) 2026, June 2026
 
-- name: Attended SIGGRAPH Asia 2025 in Hong Kong
-  i18n:
-  gh_user: 
-  repo: 
-  #img: /static/assets/img/landing/award_2025_1.png
-  img: /static/assets/img/landing/SIGGRAPH_ASIA_Hong_Kong.jpg
-  desc: SeonMin Kim, HyeWon Hwang, DaeHo Jo, GyuBin Shin,JaeHoon Lee, SIGGRAPH ASIA, December 2025
-  #img_size: 10
 
 - name: Scalable feed-forward and backward quantum image representation
   i18n:
@@ -77,14 +69,6 @@
   repo: Stereo
   img: /static/assets/img/landing/stereo.png
   desc: SeonMin Kim, Gang-Joon Yoon, Jinjoo Song, and Sang Min Yoon, "Scalable feed-forward and backward quantum image representation", Engineering Applications of Artificial Intelligence, February 2026.
-
-
-- name: Person re-identification transformer with patch attention and pruning
-  i18n:
-  gh_user: 
-  repo: 
-  img: /static/assets/img/landing/fabrice.png
-  desc: Fabrice Ndayishimiye, Gang-Joon Yoon, Joonjae Lee, and Sang Min Yoon, "Person re-identification transformer with patch attention and pruning", Journal of Visual Communication and Image Representation, November 2024.
 
 - name: Unified spatio-temporal attention mixformer for visual object tracking
   i18n:
@@ -99,13 +83,6 @@
   repo: Fusing-Bi-directional-Global-Local-Features-for-Single-Image-Super-Resolution
   img: /static/assets/img/landing/super-resolution_2023.png
   desc: Kyomin Hwang, Gang-Joon Yoon, Jinjoo Song and Sang Min Yoon, "Fusing-Bi-directional-Global-Local-Features-for-Single-Image-Super-Resolution," Enginneering Application of Artificial Intelligence, January 2024.
-
-- name: Quantum Computing
-  i18n:
-  gh_user: ksm999
-  repo: QuantumComputing
-  img: /static/assets/img/landing/QuantumComputing.png
-  desc: Sun Min Kim and Sang Min Yoon, Quantum image processing with stereographic projection method and novel RGB color space August 2023.  <br /> <br /> <br />
 
 - name: Self-supervised deep geometric subspace clustering network
   i18n:
