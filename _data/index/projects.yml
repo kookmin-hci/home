@@ -9,7 +9,15 @@
   img: /static/assets/img/landing/seomin_lable_free.png
   desc: "SeonMin Kim, Hoseok Kwon, Ilsun You, Sang Min Yoon, Label-Free Quantum Anomaly Detection for 5G Security: A Comparative Study, Mobisec 2026, December 2026"
 
-
+- name: AI 서울테크 장학금 수여
+  i18n:
+  gh_user: 
+  repo: 
+  #img: /static/assets/img/landing/award_2025_2.png
+  img: /static/assets/img/landing/2026_ai_reward.jpg
+  desc: SeonMin Kim, 서울미래인재재단, June 2026 
+  #img_size: 10
+  
 - name: "ContrastCoop: Cross-Agent Contrastive Alignment for Sparse Query Cooperative Perception"
   i18n:
   gh_user: 
@@ -53,16 +61,6 @@
   repo: TE-VMamba
   img: /static/assets/img/landing/cvpr2026_hyewon.png
   desc: HyeWon Hwang and Sang Min Yoon, "SSM-Aware Token-Efficient VMamba via Adaptive Patch Pruning and Merging for Person Re-Identification", IEEE/CVF Conference on Computer Vision and Pattern Recognition(CVPR) 2026, June 2026
-
-
-- name: AI 서울테크 장학금 수여
-  i18n:
-  gh_user: 
-  repo: 
-  #img: /static/assets/img/landing/award_2025_2.png
-  img: /static/assets/img/landing/2026_ai_reward.jpg
-  desc: SeonMin Kim, 서울미래인재재단, June 2026 
-  #img_size: 10
 
 - name: Attended SIGGRAPH Asia 2025 in Hong Kong
   i18n:
